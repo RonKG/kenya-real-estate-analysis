@@ -1,0 +1,35 @@
+﻿.\.conda\python.exe : Traceback (most recent call last):
+At line:1 char:1
++ .\.conda\python.exe run_analysis.py 2>&1 | Out-File -FilePath analysi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading data...
+Loaded 312,505 rows
+
+======================================================================
+PHASE 6: NUMERIC DISTRIBUTIONS - Price outliers and ranges
+======================================================================
+                   count         mean           std   min         1%          5%         25%          50%          75%           95%           99%           max          iqr
+price_kes       312307.0  49929086.62  1.842707e+08  1.00  599000.00  4000000.00  8600000.00  14000000.00  29000000.00  1.900000e+08  5.500000e+08  1.000000e+10  20400000.00
+bedrooms        264301.0         2.84  1.810000e+00  1.00       1.00        1.00        2.00         3.00         4.00  5.000000e+00  6.000000e+00  1.910000e+02         2.00
+bathrooms       259085.0         3.73  6.190000e+00  1.00       1.00        1.00        2.00         3.00         4.00  6.000000e+00  4.500000e+01  1.910000e+02         2.00
+parking_spaces  210820.0         2.07  3.050000e+00  1.00       1.00        1.00        1.00         2.00         2.00  4.000000e+00  6.000000e+00  6.380000e+02         1.00
+floor_size_sqm       1.0         0.25           NaN  0.25       0.25        0.25        0.25         0.25         0.25  2.500000e-01  2.500000e-01  2.500000e-01         0.00
+size_acres       28216.0     21348.04  3.415345e+06  0.01       0.05        0.12        0.25         0.70         1.20  2.000000e+01  2.970000e+02  5.735075e+08         0.95
+
+======================================================================
+PHASE 7: TOP 30 LOCATIONS BY LISTING COUNT
+======================================================================
+  File "C:\Users\Ronald Wahome\Documents\Real Estate Market 
+Intelligence\postgres_analysis\run_analysis.py", line 51, in <module>
+    print(f"  {loc:40} | {count:6,} ({pct:5.1f}%) {bar}")
+  File "C:\Users\Ronald Wahome\Documents\Real Estate Market 
+Intelligence\postgres_analysis\.conda\Lib\encodings\cp1252.py", line 19, in 
+encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 61-78: 
+character maps to <undefined>
